@@ -1,58 +1,42 @@
-# Megetron — SEO Keyword Plan
+# Megetron — SEO Keyword Plan (Hyderabad AdMarTech)
 
-Brand line: **The Intelligence Behind Advertising**
-Category: **AdMarTech** (Advertising + Marketing + Technology)
+Goal: become the leading AdMarTech / digital growth agency for **small and medium businesses in Hyderabad**.
+Validate volumes and difficulty in Google Keyword Planner, Ahrefs or Semrush before investing.
 
-> Volumes/difficulty are not included — validate in Google Keyword Planner, Ahrefs or Semrush before committing budget.
+## 1. Money pages → target keywords
+| Page | Primary keyword | Supporting keywords |
+|---|---|---|
+| `index.html` | AdMarTech agency Hyderabad | ad tech company Hyderabad, digital marketing agency Hyderabad, marketing technology Hyderabad |
+| `digital-marketing-agency-hyderabad.html` | digital marketing agency Hyderabad | best digital marketing company Hyderabad, digital marketing for small business Hyderabad, social media marketing Hyderabad |
+| `performance-marketing-hyderabad.html` | performance marketing agency Hyderabad | Google Ads agency Hyderabad, PPC company Hyderabad, Facebook/Meta ads agency Hyderabad, lead generation agency Hyderabad, WhatsApp ads |
+| `seo-company-hyderabad.html` | SEO company Hyderabad | SEO services Hyderabad, local SEO Hyderabad, technical SEO, AI SEO, agentic SEO, AI search / GEO optimisation |
+| `website-development-hyderabad.html` | website development company Hyderabad | website design Hyderabad, WordPress developers Hyderabad, ecommerce website Hyderabad, landing page design |
+| `ai-workflow-agents-hyderabad.html` | AI workflow agents Hyderabad | WhatsApp AI agent, CRM integration Hyderabad, lead management, AI chatbot for business|
+| `platform.html` | AdMarTech platform | AI agents for marketing, multi-agent system, agentic AI, AdTron, RankTron, FlowTron, SiteTron (brand terms) |
 
-## 1. Primary (homepage)
-- AdMarTech agency
-- AI advertising agency
-- performance marketing agency
-- marketing intelligence platform / agency
-- AI media buying
-- data-driven advertising agency
-- marketing technology (MarTech) agency
+## 2. Local modifiers (add to titles/H2s/content as you build pages)
+Hitech City, Madhapur, Gachibowli, Kondapur, Jubilee Hills, Banjara Hills, Begumpet, Secunderabad, Ameerpet, Kukatpally, Miyapur, Uppal, Dilsukhnagar, LB Nagar, Telangana.
+Pattern ideas: "SEO company in Gachibowli", "digital marketing agency in Hitech City", "Google Ads for clinics in Hyderabad".
 
-## 2. Service-page keywords (`services.html`)
-| Service | Target keywords |
-|---|---|
-| AI media buying | AI media buying services, programmatic advertising agency, PPC management agency, Google Ads agency, Meta ads agency, TikTok ads agency, Performance Max management |
-| Marketing intelligence | marketing attribution services, multi-touch attribution, marketing mix modelling, GA4 consulting, server-side tracking setup, marketing analytics agency, Looker Studio dashboards |
-| Creative intelligence | ad creative testing, UGC ad agency, short-form video ads agency, dynamic creative optimisation, creative analytics |
-| MarTech & data | CDP implementation, first-party data strategy, conversion API setup, CRM integration services, marketing automation agency, BigQuery marketing data |
-| Performance SEO | technical SEO agency, topic cluster strategy, generative engine optimisation (GEO), AI search optimisation, enterprise SEO |
-| CRM & lifecycle | email marketing agency, WhatsApp marketing automation, lead nurturing, customer retention marketing, abandoned cart automation |
+## 3. Industry pages to add next (high local intent)
+digital marketing for clinics/doctors Hyderabad · real estate digital marketing Hyderabad · coaching institute marketing Hyderabad · jewellery & retail marketing Hyderabad · restaurant marketing Hyderabad · B2B/manufacturing lead generation Hyderabad · startup SEO Hyderabad.
 
-## 3. Blog / content pillars (long-tail)
-- what is AdMarTech / adtech vs martech *(published)*
-- how does AI media buying work *(published)*
-- first-party data strategy after cookies / server-side tracking *(published)*
-- Performance Max vs Advantage+ for ecommerce
-- how to measure incrementality in paid media
-- ROAS vs MER vs CAC payback — which metric to trust
-- how to connect CRM data to Google Ads / Meta (offline conversions)
-- creative fatigue detection and refresh cadence
-- GEO: how to appear in ChatGPT / Gemini / Perplexity answers
-- B2B LinkedIn Ads pipeline playbook
+## 4. Blog roadmap (2 posts/month)
+- Local SEO checklist for Hyderabad businesses *(listed as coming soon)*
+- Google Business Profile optimisation guide
+- Google Ads vs Meta Ads for local businesses
+- WhatsApp marketing for small business (India, consent & compliance)
+- How to track leads from ads to sales (GA4 + CRM)
+- SEO for AI search (GEO): how brands get cited by AI assistants
+- Website speed and Core Web Vitals for Indian mobile users
+- Cost factors in digital marketing in Hyderabad (no fake price lists)
 
-## 4. Commercial-intent / local variants
-Add city/country modifiers once you decide your target markets, e.g.:
-- "AdMarTech agency in [city]"
-- "AI advertising agency India / USA / UK / UAE"
-- "performance marketing agency for [industry]" (ecommerce, SaaS, education, real estate, healthcare, fintech)
-
-## 5. On-page checklist (already implemented)
-- Unique `<title>` (≤ 65 chars) and meta description (≤ 160 chars) on every page
-- One `<h1>` per page, keyword-led `<h2>` sections
-- Canonical URLs, Open Graph + Twitter cards
-- JSON-LD: Organization (all pages), FAQPage (home, services), Article (blog)
-- `sitemap.xml` + `robots.txt`
-- Mobile-first responsive layout, no render-blocking JS, SVG graphics (fast LCP)
-
-## 6. Next steps after launch
-1. Replace placeholders (domain, email, phone, address) and re-submit `sitemap.xml` in Google Search Console.
-2. Create a Google Business Profile.
-3. Publish 2 articles per month from the pillar list above; interlink to `services.html`.
-4. Add real case studies and testimonials as soon as you have them (strong E-E-A-T signal).
-5. Build links via digital PR, partner directories (Clutch, GoodFirms, DesignRush) and guest articles.
+## 5. Launch checklist
+1. Go live on the final domain; enable SSL; uncomment the redirect in `.htaccess`.
+2. Add site to **Google Search Console** and **Bing Webmaster Tools**; submit `sitemap.xml`.
+3. Create / claim **Google Business Profile** (category: Marketing agency / Internet marketing service; add phone, hours, services, area served, photos, logo).
+4. Install **GA4** + Tag Manager; track calls, WhatsApp clicks and form submits as conversions.
+5. Add real address, social profiles (`sameAs` in JSON-LD) and real client case studies/testimonials.
+6. Get listed on Clutch, GoodFirms, DesignRush, Justdial, Sulekha and local Hyderabad business directories with identical Name-Address-Phone.
+7. Earn links: guest posts, Hyderabad business communities, T-Hub/startup ecosystem, podcasts, partner agencies.
+8. Track monthly: impressions, clicks, top queries, GBP calls, leads by source.

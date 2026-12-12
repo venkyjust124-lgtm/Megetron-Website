@@ -1,0 +1,22 @@
+# Megetron
+> Megetron is an AdMarTech agency in Hyderabad, Telangana, India. Tagline: The Intelligence Behind Advertising. We help small and medium businesses grow with performance marketing, AI-powered SEO, AI workflow agents and fast website building, powered by an AI agent stack.
+
+## Platform
+- AdTron: performance marketing intelligence (data analysis and suggested campaign inputs, reviewed by strategists)
+- RankTron: AI-powered SEO connected to search, analytics and CRM data
+- FlowTron: client and lead AI workflow agents
+- SiteTron: modular engine for fast, SEO-ready website building
+
+## Key pages
+- https://www.megetron.com/ — Home
+- https://www.megetron.com/platform.html — Platform
+- https://www.megetron.com/services.html — Services
+- https://www.megetron.com/digital-marketing-agency-hyderabad.html — Digital marketing in Hyderabad
+- https://www.megetron.com/performance-marketing-hyderabad.html — Performance marketing
+- https://www.megetron.com/seo-company-hyderabad.html — AI-powered SEO
+- https://www.megetron.com/website-development-hyderabad.html — Website development
+- https://www.megetron.com/ai-workflow-agents-hyderabad.html — AI workflow agents
+
+## Contact
+- Phone / WhatsApp: +91 63050 80106
+- Email: intelligence@megetron.com

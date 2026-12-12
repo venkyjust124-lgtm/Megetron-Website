@@ -1,37 +1,53 @@
 # Megetron — The Intelligence Behind Advertising
 
-Static, dependency-free website (HTML + CSS + vanilla JS) for the Megetron AdMarTech agency.
-Built in the visual style of the Agenio theme (light boxed layout, neon-green accent, dotted hero bands, 4-panel services row, 3D buttons) with original Megetron copy.
+Static, dependency-free website (HTML + CSS + vanilla JS) for **Megetron**, an AdMarTech agency in Hyderabad.
+Brand colours are taken from the logo: lime `#84FF00` on a clean white and neutral-grey layout (the logo keeps its own dark-green background only in the preloader and favicon).
+Layout style inspired by the Agenio theme, with original copy, animations and the Megetron logo.
 
-> **Licensing note:** the Sunsive font files, dotted/grid SVG shapes, arrow icons and the four dark service images in `assets/fonts` and `assets/img` come from the Agenio theme package you purchased. They are covered by your ThemeForest license for one end product (this site). Do not redistribute them separately or reuse them on other projects.
+## Pages (17)
+| Page | Purpose / target keyword |
+|---|---|
+| `index.html` | AdMarTech & performance marketing, Hyderabad |
+| `platform.html` | AI agents: AdTron, RankTron, FlowTron, SiteTron + Megetron Core |
+| `services.html` | All services |
+| `digital-marketing-agency-hyderabad.html` | Local hub page: areas + industries |
+| `performance-marketing-hyderabad.html` | Performance marketing agency Hyderabad |
+| `seo-company-hyderabad.html` | AI SEO company Hyderabad |
+| `website-development-hyderabad.html` | Website development Hyderabad |
+| `ai-workflow-agents-hyderabad.html` | AI workflow agents Hyderabad |
+| `about.html`, `work.html`, `contact.html`, `404.html` | Company pages |
+| `blog.html` + 4 articles in `/blog` | Content marketing |
 
-## Pages
-`index.html` · `about.html` · `services.html` · `work.html` (playbooks) · `blog.html` + 3 articles in `/blog` · `contact.html` · `404.html`
+## Contact details already set
+Phone / WhatsApp **+91 63050 80106** · Email **intelligence@megetron.com**
 
-## Before you go live — replace these placeholders
+## Confirm before going live
 | What | Where |
 |---|---|
-| Domain `https://www.megetron.com` | all `<link rel="canonical">`, `<meta property="og:url">`, `sitemap.xml`, `robots.txt` (search & replace) |
-| Email `hello@megetron.com` | footer, contact pages, `assets/js/main.js` |
-| Phone `+91 00000 00000`, office address, hours | footer and contact blocks |
+| Domain `https://www.megetron.com` | canonical tags, `sitemap.xml`, `robots.txt`, `llms.txt`, `.htaccess` (search & replace if different) |
+| Agent names AdTron / RankTron / FlowTron / SiteTron / Megetron Core | proposed names — change in `platform.html`, `index.html` and the 4 landing pages if you pick others (and check trademark availability) |
+| Platform copy | describes intended capabilities — edit to match exactly what is live today |
+| Office address | add the full street address to the footer / contact page and to the JSON-LD (`address`) once you have one |
 | Social links (`#`) | footer |
-| Form endpoint `https://formspree.io/f/YOUR_FORM_ID` | contact forms. Create a free form at formspree.io and paste the ID. Until then the form falls back to opening the visitor's email app. |
-| Playbook metrics / counters | `index.html`, `about.html` — replace with real numbers and add real case studies/testimonials when available |
+| Form endpoint `https://formspree.io/f/YOUR_FORM_ID` | create a free form at formspree.io and paste the ID. Until then the form opens the visitor's email app. |
+| Playbook metrics / counters | example goals only — replace with real numbers and case studies when available |
+
+## SEO included
+Unique titles/meta descriptions, canonical + hreflang (en-IN), Open Graph/Twitter cards with a branded 1200×630 image, geo meta (Hyderabad, IN-TG), JSON-LD (ProfessionalService with Hyderabad `areaServed`, WebSite, BreadcrumbList, FAQPage, Service, Article), one H1 per page, internal linking in header/footer, `sitemap.xml`, `robots.txt`, `llms.txt` (for AI search), web manifest, favicons, lazy-loaded images, `.htaccess` (compression + caching + 404).
+See `SEO-KEYWORDS.md` for the keyword plan and launch checklist.
 
 ## Deploy
-**GitHub Pages:** push to a repo → Settings → Pages → deploy from `main` / root.
-**GoDaddy cPanel:** upload everything in this folder to `public_html` (File Manager or Git Version Control).
-**Netlify / Vercel / Cloudflare Pages:** connect the repo; no build command, publish directory `/`.
+**GoDaddy cPanel:** upload everything in this folder (including the hidden `.htaccess`) to `public_html`. After SSL is active, uncomment the HTTPS/www redirect in `.htaccess`.
+**GitHub Pages / Netlify / Cloudflare Pages:** push the repo; no build step, publish directory `/`.
 
 ```bash
 git init
 git add .
-git commit -m "Initial Megetron website"
+git commit -m "Megetron website"
 git branch -M main
 git remote add origin <your-repo-url>
 git push -u origin main
 ```
 
-## Editing
-Colours and fonts are CSS variables at the top of `assets/css/style.css` (`--accent` is the lime brand colour).
-See `SEO-KEYWORDS.md` for the keyword plan and content roadmap.
+## Licensing note
+The Sunsive font files, dotted/grid SVG shapes, arrow icons and four dark service images come from the Agenio theme package you purchased and are covered by your ThemeForest license for one end product (this site). Do not reuse them on other projects. The Megetron logo files are yours.
