@@ -85,7 +85,7 @@
       try { sessionStorage.setItem('mgt-pre', '1'); } catch (e) {}
       setTimeout(ready, 350);
       setTimeout(function () { pre.classList.remove('on'); }, 1000);
-    }, 2000);
+    }, 600);
   } else ready();
 
   /* ---------- scroll progress + parallax ---------- */
