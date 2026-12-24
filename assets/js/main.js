@@ -243,15 +243,21 @@
     addEventListener('scroll', upd, { passive: true }); upd();
   }
 
-  /* ---------- contact form: mailto fallback until a real endpoint is set ---------- */
+  /* ---------- contact form: lead.php emails the lead; show its result ---------- */
   var f = $('#contact-form');
   if (f) {
-    f.addEventListener('submit', function (e) {
-      if (f.getAttribute('action') && f.getAttribute('action').indexOf('YOUR_FORM_ID') === -1) return;
-      e.preventDefault();
-      var d = new FormData(f), body = [];
-      d.forEach(function (v, k) { body.push(k + ': ' + v); });
-      window.location.href = 'mailto:intelligence@megetron.com?subject=' + encodeURIComponent('Free growth audit enquiry — ' + (d.get('name') || '')) + '&body=' + encodeURIComponent(body.join('\n'));
-    });
+    var leadStatus = new URLSearchParams(window.location.search).get('lead');
+    if (leadStatus === 'sent' || leadStatus === 'error') {
+      var note = doc.createElement('p');
+      note.setAttribute('role', 'status');
+      note.style.cssText = 'margin:0 0 18px;padding:14px 16px;border-radius:12px;font-weight:600;' +
+        (leadStatus === 'sent'
+          ? 'background:#eaffd6;color:#173d00;border:1px solid #84ff00'
+          : 'background:#ffe9e9;color:#6b0000;border:1px solid #ffb3b3');
+      note.textContent = leadStatus === 'sent'
+        ? 'Thank you. Your request has been sent. We will reply within one business day.'
+        : 'Sorry, your request could not be sent. Please call or WhatsApp us on +91 63050 80106.';
+      f.parentNode.insertBefore(note, f);
+    }
   }
 })();
