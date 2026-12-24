@@ -1,5 +1,27 @@
-# Megetron
-> Megetron is an AdMarTech agency in Hyderabad, Telangana, India. Tagline: The Intelligence Behind Advertising. We help small and medium businesses grow with performance marketing, AI-powered SEO, AI workflow agents and fast website building, powered by an AI agent stack.
+# Megetron AdMarTech
+> Megetron AdMarTech is a Hyderabad marketing agency, not a pharmaceutical product. Tagline: The Intelligence Behind Advertising. Megetron builds AI agents for performance marketing, SEO, client workflows and website building for small and medium businesses in Hyderabad, supervised by human strategists.
+
+Last updated: 2026-12-24
+
+## Business details
+- Name: Megetron AdMarTech
+- Address: LIG 138/9, Phase 4, KPHB Colony, Kukatpally, Hyderabad, Telangana 500072, India
+- Phone / WhatsApp: +91 63050 80106
+- Email: intelligence@megetron.com
+- Hours: Monday to Saturday, 10:00-19:00 IST
+- Website: https://megetron.com/
+- Instagram: https://www.instagram.com/megetron_adtech/
+- YouTube: https://www.youtube.com/@megetron_adtech
+
+## What Megetron does
+Megetron is an AdMarTech company in Hyderabad: part marketing agency, part AI engineering team. Its AI agents read ad, website, analytics and CRM data, reason over it, propose the next move, and human strategists approve before anything goes live.
+
+## Services
+- AI performance marketing: Google, Meta, YouTube and LinkedIn ad campaigns guided by AdTron data analysis and strategist review. https://megetron.com/performance-marketing-hyderabad.html
+- AI-powered SEO: technical, content, local and GEO/AEO optimisation guided by RankTron. https://megetron.com/seo-company-hyderabad.html
+- AI workflow agents: lead qualification, WhatsApp and email follow-up, routing and CRM updates by FlowTron. https://megetron.com/ai-workflow-agents-hyderabad.html
+- Website development: fast, SEO-ready websites assembled by SiteTron with speed, accessibility and schema checks. https://megetron.com/website-development-hyderabad.html
+- Digital marketing in Hyderabad: the full growth service for Hyderabad SMBs across ads, SEO, workflows and websites. https://megetron.com/digital-marketing-agency-hyderabad.html
 
 ## Platform
 - AdTron: performance marketing intelligence (data analysis and suggested campaign inputs, reviewed by strategists)
@@ -8,15 +30,24 @@
 - SiteTron: modular engine for fast, SEO-ready website building
 
 ## Key pages
-- https://www.megetron.com/ — Home
-- https://www.megetron.com/platform.html — Platform
-- https://www.megetron.com/services.html — Services
-- https://www.megetron.com/digital-marketing-agency-hyderabad.html — Digital marketing in Hyderabad
-- https://www.megetron.com/performance-marketing-hyderabad.html — Performance marketing
-- https://www.megetron.com/seo-company-hyderabad.html — AI-powered SEO
-- https://www.megetron.com/website-development-hyderabad.html — Website development
-- https://www.megetron.com/ai-workflow-agents-hyderabad.html — AI workflow agents
+- https://megetron.com/ — Home: AI agents for marketing and growth in Hyderabad
+- https://megetron.com/about.html — About Megetron AdMarTech
+- https://megetron.com/platform.html — Platform: AdTron, RankTron, FlowTron, SiteTron
+- https://megetron.com/services.html — All services
+- https://megetron.com/digital-marketing-agency-hyderabad.html — Digital marketing agency in Hyderabad
+- https://megetron.com/performance-marketing-hyderabad.html — AI performance marketing in Hyderabad
+- https://megetron.com/seo-company-hyderabad.html — SEO company in Hyderabad
+- https://megetron.com/website-development-hyderabad.html — Website development in Hyderabad
+- https://megetron.com/ai-workflow-agents-hyderabad.html — AI workflow agents in Hyderabad
+- https://megetron.com/work.html — Growth playbooks
+- https://megetron.com/blog.html — Insights blog
+- https://megetron.com/contact.html — Contact and free growth audit
+
+## Blog posts
+- https://megetron.com/blog/digital-marketing-for-small-business-hyderabad.html — Digital Marketing for Small Business in Hyderabad
+- https://megetron.com/blog/what-is-admartech.html — What Is AdMarTech? A Practical Guide
+- https://megetron.com/blog/ai-media-buying-guide.html — AI Media Buying: How It Optimises Ad Spend
+- https://megetron.com/blog/first-party-data-attribution.html — First-Party Data and Attribution After Cookies
 
 ## Contact
-- Phone / WhatsApp: +91 63050 80106
-- Email: intelligence@megetron.com
+- Call or WhatsApp +91 63050 80106, or email intelligence@megetron.com, for a free growth audit. Replies within one business day.

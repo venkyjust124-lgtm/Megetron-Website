@@ -1,9 +1,9 @@
-# Megetron — Apache (GoDaddy cPanel) settings
-# 1) Force HTTPS + www. Enable ONLY after your SSL certificate is active.
-# RewriteEngine On
-# RewriteCond %{HTTPS} off [OR]
-# RewriteCond %{HTTP_HOST} !^www\. [NC]
-# RewriteRule ^(.*)$ https://www.megetron.com/$1 [L,R=301]
+# Megetron — Apache (Hostinger) settings
+# 1) Canonical host: force HTTPS + non-www (https://megetron.com).
+RewriteEngine On
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\.megetron\.com$ [NC]
+RewriteRule ^(.*)$ https://megetron.com/$1 [L,R=301]
 
 ErrorDocument 404 /404.html
 DirectoryIndex index.html

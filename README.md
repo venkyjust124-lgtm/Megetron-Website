@@ -24,7 +24,7 @@ Phone / WhatsApp **+91 63050 80106** · Email **intelligence@megetron.com**
 ## Confirm before going live
 | What | Where |
 |---|---|
-| Domain `https://www.megetron.com` | canonical tags, `sitemap.xml`, `robots.txt`, `llms.txt`, `.htaccess` (search & replace if different) |
+| Domain `https://megetron.com` | canonical tags, `sitemap.xml`, `robots.txt`, `llms.txt`, `.htaccess` (search & replace if different) |
 | Agent names AdTron / RankTron / FlowTron / SiteTron / Megetron Core | proposed names — change in `platform.html`, `index.html` and the 4 landing pages if you pick others (and check trademark availability) |
 | Platform copy | describes intended capabilities — edit to match exactly what is live today |
 | Office address | add the full street address to the footer / contact page and to the JSON-LD (`address`) once you have one |
@@ -37,7 +37,7 @@ Unique titles/meta descriptions, canonical + hreflang (en-IN), Open Graph/Twitte
 See `SEO-KEYWORDS.md` for the keyword plan and launch checklist.
 
 ## Deploy
-**GoDaddy cPanel:** upload everything in this folder (including the hidden `.htaccess`) to `public_html`. After SSL is active, uncomment the HTTPS/www redirect in `.htaccess`.
+**GoDaddy cPanel:** upload everything in this folder (including the hidden `.htaccess`) to `public_html`. `.htaccess` forces HTTPS + non-www (https://megetron.com) as the canonical host.
 **GitHub Pages / Netlify / Cloudflare Pages:** push the repo; no build step, publish directory `/`.
 
 ```bash
