@@ -29,7 +29,7 @@ Phone / WhatsApp **+91 63050 80106** · Email **intelligence@megetron.com**
 | Platform copy | describes intended capabilities — edit to match exactly what is live today |
 | Office address | add the full street address to the footer / contact page and to the JSON-LD (`address`) once you have one |
 | Social links (`#`) | footer |
-| Form endpoint `https://formspree.io/f/YOUR_FORM_ID` | create a free form at formspree.io and paste the ID. Until then the form opens the visitor's email app. |
+| Form endpoint `lead.php` | Homepage and contact forms post to `lead.php`, which emails every lead to megetronadmartech@gmail.com and venkyjust124@gmail.com. Requires PHP hosting with `mail()` enabled (Hostinger). |
 | Playbook metrics / counters | example goals only — replace with real numbers and case studies when available |
 
 ## SEO included
