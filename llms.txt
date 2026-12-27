@@ -17,22 +17,23 @@ Last updated: 2026-12-27
 Megetron is an AdMarTech company in Hyderabad: part marketing agency, part AI engineering team. Its AI agents read ad, website, analytics and CRM data, reason over it, propose the next move, and human strategists approve before anything goes live.
 
 ## Services
-- AI performance marketing: Google, Meta, YouTube and LinkedIn ad campaigns guided by AdTron data analysis and strategist review. https://megetron.com/performance-marketing-hyderabad.html
-- AI-powered SEO: technical, content, local and GEO/AEO optimisation guided by RankTron. https://megetron.com/seo-company-hyderabad.html
-- AI workflow agents: lead qualification, WhatsApp and email follow-up, routing and CRM updates by FlowTron. https://megetron.com/ai-workflow-agents-hyderabad.html
-- Website development: fast, SEO-ready websites assembled by SiteTron with speed, accessibility and schema checks. https://megetron.com/website-development-hyderabad.html
+- AI performance marketing: Google, Meta, YouTube and LinkedIn ad campaigns guided by Bee data analysis and strategist review. https://megetron.com/performance-marketing-hyderabad.html
+- AI-powered SEO: technical, content, local and GEO/AEO optimisation guided by Optimum. https://megetron.com/seo-company-hyderabad.html
+- AI workflow agents: lead qualification, WhatsApp and email follow-up, routing and CRM updates by CTRL. https://megetron.com/ai-workflow-agents-hyderabad.html
+- Website development: fast, SEO-ready websites assembled by FREM with speed, accessibility and schema checks. https://megetron.com/website-development-hyderabad.html
 - Digital marketing in Hyderabad: the full growth service for Hyderabad SMBs across ads, SEO, workflows and websites. https://megetron.com/digital-marketing-agency-hyderabad.html
 
 ## Platform
-- AdTron: performance marketing intelligence (data analysis and suggested campaign inputs, reviewed by strategists)
-- RankTron: AI-powered SEO connected to search, analytics and CRM data
-- FlowTron: client and lead AI workflow agents
-- SiteTron: modular engine for fast, SEO-ready website building
+- Bee: performance marketing intelligence (data analysis and suggested campaign inputs, reviewed by strategists)
+- Optimum: AI-powered SEO connected to search, analytics and CRM data
+- CTRL: client and lead AI workflow agents
+- FREM: modular engine for fast, SEO-ready website building
+- Studio: social media and content planning, drafting and publishing support
 
 ## Key pages
 - https://megetron.com/ — Home: AI agents for marketing and growth in Hyderabad
 - https://megetron.com/about.html — About Megetron AdMarTech
-- https://megetron.com/platform.html — Platform: AdTron, RankTron, FlowTron, SiteTron
+- https://megetron.com/platform.html — Platform: Bee, Optimum, CTRL, FREM, Studio
 - https://megetron.com/services.html — All services
 - https://megetron.com/digital-marketing-agency-hyderabad.html — Digital marketing agency in Hyderabad
 - https://megetron.com/performance-marketing-hyderabad.html — AI performance marketing in Hyderabad

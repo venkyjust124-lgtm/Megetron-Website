@@ -8,7 +8,7 @@ Layout style inspired by the Agenio theme, with original copy, animations and th
 | Page | Purpose / target keyword |
 |---|---|
 | `index.html` | AdMarTech & performance marketing, Hyderabad |
-| `platform.html` | AI agents: AdTron, RankTron, FlowTron, SiteTron + Megetron Core |
+| `platform.html` | AI agents: Bee, Optimum, CTRL, FREM, Studio + Megetron Core |
 | `services.html` | All services |
 | `digital-marketing-agency-hyderabad.html` | Local hub page: areas + industries |
 | `performance-marketing-hyderabad.html` | Performance marketing agency Hyderabad |
@@ -25,7 +25,7 @@ Phone / WhatsApp **+91 63050 80106** · Email **intelligence@megetron.com**
 | What | Where |
 |---|---|
 | Domain `https://megetron.com` | canonical tags, `sitemap.xml`, `robots.txt`, `llms.txt`, `.htaccess` (search & replace if different) |
-| Agent names AdTron / RankTron / FlowTron / SiteTron / Megetron Core | proposed names — change in `platform.html`, `index.html` and the 4 landing pages if you pick others (and check trademark availability) |
+| Agent names Bee / Optimum / CTRL / FREM / Studio / Megetron Core | proposed names — change in `platform.html`, `index.html` and the landing pages if you pick others (and check trademark availability) |
 | Platform copy | describes intended capabilities — edit to match exactly what is live today |
 | Office address | add the full street address to the footer / contact page and to the JSON-LD (`address`) once you have one |
 | Social links (`#`) | footer |

@@ -12,7 +12,7 @@ Validate volumes and difficulty in Google Keyword Planner, Ahrefs or Semrush bef
 | `seo-company-hyderabad.html` | SEO company Hyderabad | SEO services Hyderabad, local SEO Hyderabad, technical SEO, AI SEO, agentic SEO, AI search / GEO optimisation |
 | `website-development-hyderabad.html` | website development company Hyderabad | website design Hyderabad, WordPress developers Hyderabad, ecommerce website Hyderabad, landing page design |
 | `ai-workflow-agents-hyderabad.html` | AI workflow agents Hyderabad | WhatsApp AI agent, CRM integration Hyderabad, lead management, AI chatbot for business|
-| `platform.html` | AdMarTech platform | AI agents for marketing, multi-agent system, agentic AI, AdTron, RankTron, FlowTron, SiteTron (brand terms) |
+| `platform.html` | AdMarTech platform | AI agents for marketing, multi-agent system, agentic AI, Bee, Optimum, CTRL, FREM, Studio (brand terms) |
 
 ## 2. Local modifiers (add to titles/H2s/content as you build pages)
 Hitech City, Madhapur, Gachibowli, Kondapur, Jubilee Hills, Banjara Hills, Begumpet, Secunderabad, Ameerpet, Kukatpally, Miyapur, Uppal, Dilsukhnagar, LB Nagar, Telangana.
