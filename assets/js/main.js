@@ -220,7 +220,7 @@
   /* ---------- hero console typewriter ---------- */
   var term = $('[data-term]');
   if (term) {
-    var lines = ["› AdTron  ingest · google_ads, meta_ads, crm  [3 sources]", "› AdTron  anomaly · CPL +18%  ‘Gachibowli · WhatsApp leads’", "› AdTron  propose · shift 15% budget → ‘Hitech City · Search’  conf 0.82", "› Core    route → strategist review · status: awaiting approval", "› RankTron  gap · ‘best clinic near Madhapur’ · impact: high", "› FlowTron  lead #2841 qualified · routed · reply sent in 41s"], li = 0, line = $('.tl', term), buf = [];
+    var lines = ["› Bee  ingest · google_ads, meta_ads, crm  [3 sources]", "› Bee  anomaly · CPL +18%  ‘Gachibowli · WhatsApp leads’", "› Bee  propose · shift 15% budget → ‘Hitech City · Search’  conf 0.82", "› Core    route → strategist review · status: awaiting approval", "› Optimum  gap · ‘best clinic near Madhapur’ · impact: high", "› CTRL  lead #2841 qualified · routed · reply sent in 41s"], li = 0, line = $('.tl', term), buf = [];
     var colour = function (t) { return t.replace(/^(› \w+)/, '<b>$1</b>'); };
     var type = function () {
       var txt = lines[li % lines.length], k = 0;
