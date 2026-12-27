@@ -243,9 +243,27 @@
     addEventListener('scroll', upd, { passive: true }); upd();
   }
 
+  /* ---------- GA4 key events: phone, WhatsApp, lead form ---------- */
+  function trackEvent(name, params) {
+    if (typeof gtag === 'function') gtag('event', name, params || {});
+  }
+  doc.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('tel:') === 0) {
+      trackEvent('phone_call_click', { link_url: href, page_path: window.location.pathname });
+    } else if (href.indexOf('https://wa.me/') === 0 || href.indexOf('http://wa.me/') === 0) {
+      trackEvent('whatsapp_click', { link_url: href, page_path: window.location.pathname });
+    }
+  });
+
   /* ---------- contact form: lead.php emails the lead; show its result ---------- */
   var f = $('#contact-form');
   if (f) {
+    f.addEventListener('submit', function () {
+      trackEvent('generate_lead', { form_id: 'contact-form', page_path: window.location.pathname });
+    });
     var leadStatus = new URLSearchParams(window.location.search).get('lead');
     if (leadStatus === 'sent' || leadStatus === 'error') {
       var note = doc.createElement('p');
