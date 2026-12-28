@@ -24,6 +24,8 @@ declare(strict_types=1);
  */
 
 $recipients = [
+    'megetronadmartech@gmail.com',
+    'venkyjust124@gmail.com',
     'intelligence@megetron.com',
 ];
 $fromAddress = 'intelligence@megetron.com';
