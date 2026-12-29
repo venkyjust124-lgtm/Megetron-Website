@@ -1,7 +1,7 @@
 # Megetron AdMarTech
 > Megetron AdMarTech is a Hyderabad marketing agency, not a pharmaceutical product. Tagline: The Intelligence Behind Advertising. Megetron builds AI agents for performance marketing, SEO, client workflows and website building for small and medium businesses in Hyderabad, supervised by human strategists.
 
-Last updated: 2026-12-27
+Last updated: 2026-12-29
 
 ## Business details
 - Name: Megetron AdMarTech
@@ -103,3 +103,7 @@ Megetron is an AdMarTech company in Hyderabad: part marketing agency, part AI en
 - E-commerce Marketing in Hyderabad: A Growth Guide for Online Stores: https://megetron.com/blog/ecommerce-marketing-hyderabad-guide.html
 - Marketing Automation for Small Businesses in India: Start Simple: https://megetron.com/blog/marketing-automation-small-business-india.html
 - Landing Page That Converts Ads: A Practical Checklist: https://megetron.com/blog/landing-page-that-converts-ads.html
+
+## Hyperlocal blogs (2026-12-28 to 2026-12-29)
+- Digital Marketing Agency in KPHB Colony: Get More Calls, WhatsApp Enquiries and Customers: https://megetron.com/blog/digital-marketing-agency-kphb-colony.html
+- Meta Ads Agency in Kukatpally: Get WhatsApp Leads, Calls and Sales: https://megetron.com/blog/meta-ads-agency-kukatpally.html
